@@ -1,2 +1,3 @@
 # Voice_Assistent
-My assistent
+My assistent - first commit
+
